@@ -1,0 +1,4 @@
+import pyqrcode
+url='https://www.google.com/search?q=move+to+heaven&sxsrf=ALiCzsZCvw0L99qNvn7G5zKlOi6g7tLloQ%3A1652612310622&source=hp&ei=1tyAYrjmI4ipoAT1xbTwBw&iflsig=AJiK0e8AAAAAYoDq5vvJ1nkTdeHRj8MAJh8Ee4DEjS5k&ved=0ahUKEwi4qeXNrOH3AhWIFIgKHfUiDX4Q4dUDCA0&oq=&gs_lcp=Cgdnd3Mtd2l6EAEYBTINCC4QxwEQ0QMQ6gIQJzIHCCMQ6gIQJzIHCCMQ6gIQJzIHCCMQ6gIQJzIHCCMQ6gIQJzIHCC4Q6gIQJzIHCCMQ6gIQJzIHCCMQ6gIQJzIHCC4Q6gIQJzIHCCMQ6gIQJ1AAWABghCBoAXAAeACAAQCIAQCSAQCYAQCwAQo&sclient=gws-wiz&gs_ssp=eJzj4tVP1zc0zDDNyciyKCg0YPTiy80vS1UoyVfISE0sS80DAJdCCg0'
+k=pyqrcode.create(url)
+k.svg('Qr2.svg')
